@@ -32,3 +32,22 @@ This repository contains my curated Excel projects showcasing skills in **data c
 
 ### 7. Task 5 Equality Table
 - Automated comparison of expected vs actual values
+- IF formulas for validation
+
+### 8. Data Cleaning Workbook
+- Handling missing values, duplicates, and formatting issues
+- Preparing datasets for dashboards
+
+---
+
+## 🛠️ Skills Demonstrated
+- **Excel:** PivotTables, Power Query, Charts, Automation, KPI Reporting  
+- **Data Cleaning:** Handling missing values, duplicates, formatting issues  
+- **Visualization:** Storytelling with charts, slicers, and filters  
+- **Business Impact:** Turning raw data into actionable insights  
+
+---
+
+## 🚀 Purpose
+This repository serves as a **portfolio of Excel projects**, demonstrating my ability to transform raw data into meaningful dashboards for decision-making. It highlights both **technical proficiency** and **business understanding**.
+
